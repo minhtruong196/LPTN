@@ -1,0 +1,12 @@
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+/runs/
+
+# Motor-CAD model and workspace records contain local metadata
+/Basic_Model.mot
+/Basic_Model.bak
+/Basic_Model/
+/data/Thermal_setup.pptx

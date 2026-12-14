@@ -1,0 +1,693 @@
+{
+  "model": "Basic_Model",
+  "version": "analytical V1, uncalibrated",
+  "convention": "Each field is a physical input with value, unit and provenance. Lengths are in SI.",
+  "operating": {
+    "ambient": {
+      "value": 40.0,
+      "unit": "degC",
+      "source": "Basic_Model.mot: Ambient_Temperature"
+    },
+    "radiant_ambient": {
+      "value": 40.0,
+      "unit": "degC",
+      "source": "Basic_Model.mot: T_Ambient_Radiation"
+    },
+    "coolant_inlet": {
+      "value": 65.0,
+      "unit": "degC",
+      "source": "Basic_Model.mot: HousingWJ_Inlet_Temperature"
+    },
+    "emissivity": {
+      "value": 0.9,
+      "unit": "1",
+      "source": "Basic_Model.mot: Emissivity_SingleValue"
+    },
+    "radiation_efficiency": {
+      "value": 1.0,
+      "unit": "1",
+      "source": "Basic_Model.mot: RadiationEfficiency"
+    },
+    "speed": {
+      "value": 1500.0,
+      "unit": "rpm",
+      "source": "Basic_Model.mot: ShaftSpeed"
+    },
+    "pressure": {
+      "value": 101325,
+      "unit": "Pa",
+      "source": "Standard sea level; Basic_Model.mot Altitude=0"
+    },
+    "orientation": {
+      "value": "Horizontal_Mount",
+      "unit": "1",
+      "source": "Basic_Model.mot: Motor_Orientation"
+    }
+  },
+  "geometry": {
+    "housing_od": {
+      "value": 0.16,
+      "unit": "m",
+      "source": "Basic_Model.mot: Housing_Dia"
+    },
+    "stator_od": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "Basic_Model.mot: Stator_Lam_Dia"
+    },
+    "stator_id": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "Basic_Model.mot: Stator_Bore"
+    },
+    "stator_length": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "Basic_Model.mot: Stator_Lam_Length"
+    },
+    "rotor_od": {
+      "value": 0.078,
+      "unit": "m",
+      "source": "Basic_Model.mot: RotorDiameter"
+    },
+    "rotor_length": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "Basic_Model.mot: Rotor_Lam_Length"
+    },
+    "magnet_length": {
+      "value": 0.09,
+      "unit": "m",
+      "source": "Basic_Model.mot: Magnet_Length"
+    },
+    "magnet_thickness": {
+      "value": 0.004,
+      "unit": "m",
+      "source": "Basic_Model.mot: Magnet_Thickness"
+    },
+    "shaft_od": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "Basic_Model.mot: Shaft_Dia"
+    },
+    "motor_length": {
+      "value": 0.22,
+      "unit": "m",
+      "source": "Basic_Model.mot: Motor_Length"
+    },
+    "air_gap": {
+      "value": 0.001,
+      "unit": "m",
+      "source": "Basic_Model.mot: Airgap"
+    },
+    "tooth_width": {
+      "value": 0.007,
+      "unit": "m",
+      "source": "Basic_Model.mot: Tooth_Width"
+    },
+    "slot_depth": {
+      "value": 0.018000000000000002,
+      "unit": "m",
+      "source": "Basic_Model.mot: Slot_Depth"
+    },
+    "slot_opening": {
+      "value": 0.003,
+      "unit": "m",
+      "source": "Basic_Model.mot: Slot_Opening"
+    },
+    "tip_depth": {
+      "value": 0.001,
+      "unit": "m",
+      "source": "Basic_Model.mot: Tooth_Tip_Depth"
+    },
+    "shaft_front_od": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "Basic_Model.mot: Shaft_Dia_[F]"
+    },
+    "shaft_rear_od": {
+      "value": 0.025,
+      "unit": "m",
+      "source": "Basic_Model.mot: Shaft_Dia_[R]"
+    },
+    "shaft_front_extension": {
+      "value": 0.03,
+      "unit": "m",
+      "source": "Basic_Model.mot: Shaft_Extension_[F]"
+    },
+    "shaft_rear_extension": {
+      "value": 0.0,
+      "unit": "m",
+      "source": "Basic_Model.mot: Shaft_Extension_[R]"
+    },
+    "endcap_front_thickness": {
+      "value": 0.005,
+      "unit": "m",
+      "source": "Basic_Model.mot: Endcap_Thickness_[F]"
+    },
+    "endcap_rear_thickness": {
+      "value": 0.005,
+      "unit": "m",
+      "source": "Basic_Model.mot: Endcap_Thickness_[R]"
+    },
+    "bearing_front_od": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_Dia_[F]"
+    },
+    "bearing_rear_od": {
+      "value": 0.045,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_Dia_[R]"
+    },
+    "bearing_front_width": {
+      "value": 0.012,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_Width_[F]"
+    },
+    "bearing_rear_width": {
+      "value": 0.012,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_Width_[R]"
+    },
+    "end_front_overhang": {
+      "value": 0.0399670692955881,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg_Overhang_[F]"
+    },
+    "end_rear_overhang": {
+      "value": 0.0399670692955881,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg_Overhang_[R]"
+    },
+    "end_front_bore_gap": {
+      "value": 0.002,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg-Bore_[F]"
+    },
+    "end_rear_bore_gap": {
+      "value": 0.002,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg-Bore_[R]"
+    },
+    "end_front_housing_gap": {
+      "value": 0.005,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg-Housing_[F]"
+    },
+    "end_rear_housing_gap": {
+      "value": 0.005,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg-Housing_[R]"
+    },
+    "end_front_cap_gap": {
+      "value": 0.011,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg-Endcap_[F]"
+    },
+    "end_rear_cap_gap": {
+      "value": 0.011,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg-Endcap_[R]"
+    },
+    "slots": {
+      "value": 18.0,
+      "unit": "count",
+      "source": "Basic_Model.mot: Slot_Number"
+    },
+    "poles": {
+      "value": 4.0,
+      "unit": "count",
+      "source": "Basic_Model.mot: Pole_Number"
+    },
+    "magnet_electrical_arc": {
+      "value": 140.0,
+      "unit": "electrical deg",
+      "source": "Basic_Model.mot: Magnet_Arc_[ED]",
+      "note": "Radial DXF confirms four magnet arcs spanning 70 mechanical degrees each."
+    },
+    "slot_gross_area": {
+      "value": 0.000171415671853441,
+      "unit": "m^2",
+      "source": "Motor-CAD 2025.2.2.1 get_variable(\"Slot_Area\")"
+    }
+  },
+  "winding": {
+    "bare_wire_diameter": {
+      "value": 0.00111676372226984,
+      "unit": "m",
+      "source": "Basic_Model.mot: Copper_Diameter"
+    },
+    "coated_wire_diameter": {
+      "value": 0.00119302707664334,
+      "unit": "m",
+      "source": "Basic_Model.mot: Wire_Diameter"
+    },
+    "liner_thickness": {
+      "value": 0.00025,
+      "unit": "m",
+      "source": "Basic_Model.mot: Liner_Thickness"
+    },
+    "liner_to_steel_gap": {
+      "value": 0.0,
+      "unit": "m",
+      "source": "Basic_Model.mot: Liner_-_Lam_Gap"
+    },
+    "end_turn_length_both_ends": {
+      "value": 0.23970457603317002,
+      "unit": "m",
+      "source": "Basic_Model.mot: EWdg_MLT"
+    },
+    "slot_copper_fill": {
+      "value": 0.511669736071128,
+      "unit": "1",
+      "source": "Basic_Model.mot: Slot_Fill"
+    },
+    "end_copper_fill": {
+      "value": 0.453492261484648,
+      "unit": "1",
+      "source": "Basic_Model.mot: EWdg_Fill"
+    },
+    "slot_impregnation_fraction": {
+      "value": 0.8,
+      "unit": "1",
+      "source": "Basic_Model.mot: Imp_Goodness_[Active]"
+    },
+    "end_impregnation_fraction": {
+      "value": 0.8,
+      "unit": "1",
+      "source": "Basic_Model.mot: Imp_Goodness_[EWdg]"
+    },
+    "recorded_conductors_per_slot": {
+      "value": 70.0,
+      "unit": "count",
+      "source": "Basic_Model.mot: ConductorsPerSlot",
+      "note": "Retained for audit. The enabled Copper_Slot_Fill definition is used to determine copper cross-section."
+    },
+    "definition": {
+      "value": "Copper_Slot_Fill",
+      "unit": "1",
+      "source": "Basic_Model.mot: Wdg_Definition"
+    },
+    "arrangement": {
+      "value": "Overlapping",
+      "unit": "1",
+      "source": "Basic_Model.mot: Winding_Type"
+    }
+  },
+  "material": {
+    "housing": {
+      "value": 168.0,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Housing_Active"
+    },
+    "endcap": {
+      "value": 168.0,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Endcap_Front"
+    },
+    "shaft": {
+      "value": 52.0,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Shaft_Active"
+    },
+    "copper": {
+      "value": 401.0,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Copper_Active"
+    },
+    "enamel": {
+      "value": 0.22,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Insulation_Active"
+    },
+    "liner": {
+      "value": 0.14,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Slot_Liner"
+    },
+    "resin": {
+      "value": 0.2,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Impreg_Active"
+    },
+    "end_resin": {
+      "value": 0.2,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Impreg_EW_Front"
+    },
+    "magnet": {
+      "value": 7.6,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Thermal_Conductivity_Magnet"
+    },
+    "stator_steel": {
+      "value": 30.0,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Stator_Lam_Back_Iron"
+    },
+    "rotor_steel": {
+      "value": 30.0,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Rotor_Lam_Back_Iron"
+    },
+    "interlamination_stator": {
+      "value": 0.02723,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Thermal_Conductivity_StatorToothInterLamination"
+    },
+    "interlamination_rotor": {
+      "value": 0.02723,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Thermal_Conductivity_RotorToothInterLamination"
+    },
+    "bearing_steel": {
+      "value": 30.0,
+      "unit": "W/(m K)",
+      "source": "Basic_Model.mot: Conductivity_Bearing_Front"
+    },
+    "stator_stacking": {
+      "value": 0.97,
+      "unit": "1",
+      "source": "Basic_Model.mot: Stacking_Factor_Stator"
+    },
+    "rotor_stacking": {
+      "value": 0.97,
+      "unit": "1",
+      "source": "Basic_Model.mot: Stacking_Factor_Rotor"
+    },
+    "copper_density": {
+      "value": 8933.0,
+      "unit": "kg/m^3",
+      "source": "Basic_Model.mot: Density_Copper_Active"
+    }
+  },
+  "interfaces": {
+    "stator_housing": {
+      "value": 3e-05,
+      "unit": "m",
+      "source": "Basic_Model.mot: Stator_Lam_-_Housing"
+    },
+    "magnet_rotor": {
+      "value": 5e-06,
+      "unit": "m",
+      "source": "Basic_Model.mot: Magnet_-_Rotor_Lam"
+    },
+    "rotor_shaft": {
+      "value": 5e-06,
+      "unit": "m",
+      "source": "Basic_Model.mot: Rotor_Lam_-_Shaft"
+    },
+    "housing_endcap_front": {
+      "value": 5e-06,
+      "unit": "m",
+      "source": "Basic_Model.mot: HOUSING_-_ENDCAP_[F]"
+    },
+    "housing_endcap_rear": {
+      "value": 5e-06,
+      "unit": "m",
+      "source": "Basic_Model.mot: HOUSING_-_ENDCAP_[R]"
+    },
+    "bearing_shaft_front": {
+      "value": 1.12e-05,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_-_Shaft_[F]"
+    },
+    "bearing_shaft_rear": {
+      "value": 1.12e-05,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_-_Shaft_[R]"
+    },
+    "bearing_endcap_front": {
+      "value": 7.3e-06,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_-_Endcap_[F]"
+    },
+    "bearing_endcap_rear": {
+      "value": 7.3e-06,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_-_Endcap_[R]"
+    },
+    "bearing_effective_front": {
+      "value": 0.0004,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_Effective_Gap_[F]"
+    },
+    "bearing_effective_rear": {
+      "value": 0.0004,
+      "unit": "m",
+      "source": "Basic_Model.mot: Bearing_Effective_Gap_[R]"
+    },
+    "gap_medium": {
+      "value": "air",
+      "unit": "1",
+      "source": "Basic_Model.mot: equivalent gaps and Gap_Material entries; air approximation used uniformly in V1."
+    }
+  },
+  "jacket": {
+    "flow": {
+      "value": 6.66666666666667e-05,
+      "unit": "m^3/s",
+      "source": "Basic_Model.mot: WJ_Fluid_Volume_Flow_Rate",
+      "note": "Stored in SI; equals 4 L/min."
+    },
+    "base_thickness": {
+      "value": 0.0015,
+      "unit": "m",
+      "source": "Basic_Model.mot: Fin_Base_Thickness"
+    },
+    "cover_thickness": {
+      "value": 0.0015,
+      "unit": "m",
+      "source": "Basic_Model.mot: Fin_Cover_Thickness"
+    },
+    "duct_wall_thickness": {
+      "value": 0.0,
+      "unit": "m",
+      "source": "Basic_Model.mot: HousingWJ_Wall_Thickness"
+    },
+    "roughness": {
+      "value": 2.5e-06,
+      "unit": "m",
+      "source": "Basic_Model.mot: WJ_Duct_Wall_Roughness_Active",
+      "note": "Recorded; smooth-wall Gnielinski correlation used in V1."
+    },
+    "type": {
+      "value": "Axial_Water_Jacket",
+      "unit": "1",
+      "source": "Basic_Model.mot: Housing_Type"
+    },
+    "fluid": {
+      "value": "EGW 50/50",
+      "unit": "1",
+      "source": "Basic_Model.mot: Housing_Water_Jacket_Fluid_Name"
+    },
+    "straight_length_total": {
+      "value": 4.05,
+      "unit": "m",
+      "source": "Motor-CAD get_variable(\"HousingWJ_Channel_Length_A_Calculated\")"
+    },
+    "section_area": {
+      "value": 5.93038285837619e-05,
+      "unit": "m^2",
+      "source": "Motor-CAD get_variable(\"HousingWJ_Channel_CSArea_A_Calculated\")"
+    },
+    "flow_paths": {
+      "value": 1,
+      "unit": "count",
+      "source": "Assumed one serial zigzag path from axial jacket configuration and 4.05 m = 45 x 90 mm. Turns excluded from wetted length."
+    },
+    "conductivity": {
+      "value": [
+        [
+          -25.0,
+          0.35
+        ],
+        [
+          0.0,
+          0.37
+        ],
+        [
+          25.0,
+          0.39
+        ],
+        [
+          50.0,
+          0.405
+        ],
+        [
+          75.0,
+          0.415
+        ],
+        [
+          100.0,
+          0.42
+        ]
+      ],
+      "unit": [
+        "degC",
+        "W/(m K)"
+      ],
+      "source": "Basic_Model.mot: Housing_Water_Jacket_Fluid_Conductivity_Temp and _Value"
+    },
+    "heat_capacity": {
+      "value": [
+        [
+          -25.0,
+          3000.0
+        ],
+        [
+          100.0,
+          3700.0
+        ]
+      ],
+      "unit": [
+        "degC",
+        "J/(kg K)"
+      ],
+      "source": "Basic_Model.mot: Housing_Water_Jacket_Fluid_Specific_Heat_Temp and _Value"
+    },
+    "density": {
+      "value": [
+        [
+          -20.0,
+          1100.0
+        ],
+        [
+          0.0,
+          1088.0
+        ],
+        [
+          20.0,
+          1076.0
+        ],
+        [
+          100.0,
+          1032.0
+        ]
+      ],
+      "unit": [
+        "degC",
+        "kg/m^3"
+      ],
+      "source": "Basic_Model.mot: Housing_Water_Jacket_Fluid_Density_Temp and _Value"
+    },
+    "viscosity": {
+      "value": [
+        [
+          -20.0,
+          2e-05
+        ],
+        [
+          0.0,
+          7.81e-06
+        ],
+        [
+          20.0,
+          3.72e-06
+        ],
+        [
+          40.0,
+          2.25e-06
+        ],
+        [
+          60.0,
+          1.42e-06
+        ],
+        [
+          80.0,
+          9.6e-07
+        ],
+        [
+          100.0,
+          7.75e-07
+        ]
+      ],
+      "unit": [
+        "degC",
+        "m^2/s"
+      ],
+      "source": "Basic_Model.mot: Housing_Water_Jacket_Fluid_Kinematic_Viscosity_Temp and _Value"
+    }
+  },
+  "loss": {
+    "copper": {
+      "value": 286.6,
+      "unit": "W",
+      "source": "Basic_Model.mot: Armature_Copper_Loss_@Ref_Speed"
+    },
+    "stator_yoke": {
+      "value": 21.22,
+      "unit": "W",
+      "source": "Basic_Model.mot: Stator_Iron_Loss_@Ref_Speed_[Back_Iron]"
+    },
+    "stator_tooth": {
+      "value": 13.54,
+      "unit": "W",
+      "source": "Basic_Model.mot: Stator_Iron_Loss_@Ref_Speed_[Tooth]"
+    },
+    "magnet": {
+      "value": 0.7006,
+      "unit": "W",
+      "source": "Basic_Model.mot: Magnet_Iron_Loss_@Ref_Speed"
+    },
+    "rotor_yoke": {
+      "value": 0.8719,
+      "unit": "W",
+      "source": "Basic_Model.mot: Rotor_Iron_Loss_@Ref_Speed_[Back_Iron]"
+    },
+    "bearing_front": {
+      "value": 0.0,
+      "unit": "W",
+      "source": "Basic_Model.mot: Friction_Loss_[F]_@Ref_Speed"
+    },
+    "bearing_rear": {
+      "value": 0.0,
+      "unit": "W",
+      "source": "Basic_Model.mot: Friction_Loss_[R]_@Ref_Speed"
+    },
+    "windage": {
+      "value": 0.0,
+      "unit": "W",
+      "source": "Basic_Model.mot: Windage_Loss_@Ref_Speed"
+    },
+    "reference_speed": {
+      "value": 1500,
+      "unit": "rpm",
+      "source": "Basic_Model.mot: Loss_RPM_Ref, active copper and iron/magnet entries"
+    }
+  },
+  "assumptions": {
+    "end_air_velocity_ratio": {
+      "value": 0.3,
+      "unit": "1",
+      "source": "Engineering assumption / standard dry-air property",
+      "note": "No local air velocities; bulk end-space speed uses 30 percent of rotor tip speed."
+    },
+    "air_cp": {
+      "value": 1007,
+      "unit": "J/(kg K)",
+      "source": "Engineering assumption / standard dry-air property",
+      "note": "Dry air in the working temperature range."
+    },
+    "air_pr": {
+      "value": 0.707,
+      "unit": "1",
+      "source": "Engineering assumption / standard dry-air property",
+      "note": "Dry air over the working temperature range."
+    },
+    "air_r": {
+      "value": 287.05,
+      "unit": "J/(kg K)",
+      "source": "Engineering assumption / standard dry-air property",
+      "note": "Dry-air specific gas constant."
+    },
+    "end_same_copper_length_fraction": {
+      "value": 0.5,
+      "unit": "1",
+      "source": "Engineering assumption / standard dry-air property",
+      "note": "One half of total end-turn length assigned to each end."
+    }
+  },
+  "scope_note": "Fixed heat inputs at the recorded operating point; physical data only. DXF independently confirms shaft radius 22.5 mm and magnet radii 35?39 mm."
+}

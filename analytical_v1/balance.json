@@ -1,0 +1,29 @@
+{
+  "stator_k_radial": 29.100816899999998,
+  "stator_k_axial": 0.8817880489816038,
+  "rotor_k_radial": 29.100816899999998,
+  "rotor_k_axial": 0.8817880489816038,
+  "slot_pack_k": 0.536020887547398,
+  "winding_copper_cross_section_m2": 0.001478396716115226,
+  "equivalent_slot_pack_area_m2": 0.0001605198531497139,
+  "active_copper_mass_kg": 1.1885866078551581,
+  "jacket_re": 6670.0919585982,
+  "jacket_pr": 11.58015265286936,
+  "jacket_nu": 64.84400870321346,
+  "jacket_h": 3478.4328931980845,
+  "airgap_taylor": 46.50025938394019,
+  "airgap_nu": 2.0662910648350907,
+  "endspace_h": 25.37591523779699,
+  "coolant_capacity_rate_w_k": 245.72119092227265,
+  "iterations": 27,
+  "last_update_c": 6.187406142998952e-11,
+  "generated_w": 322.9325,
+  "sinks_w": {
+    "ambient": 18.064411235771246,
+    "radiant_ambient": 27.00935850252714,
+    "coolant_inlet": -0.0,
+    "coolant_transport": 277.8587302615654
+  },
+  "closure_w": 1.36196831590496e-10,
+  "max_node_residual_w": 6.45741238258779e-11
+}
