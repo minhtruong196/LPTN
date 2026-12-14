@@ -5,9 +5,5 @@ __pycache__/
 .vscode/
 /runs/
 
-# Motor-CAD model and workspace records contain local metadata
-/Basic_Model.mot
-/Basic_Model.bak
-/Basic_Model/
-/data/Thermal_setup.pptx
+# Office lock files
 ~$*

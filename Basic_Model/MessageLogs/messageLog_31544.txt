@@ -1,0 +1,15 @@
+14/12/2026 3:43:49 PM : Created file: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MessageLogs\messageLog_31544.txt
+14/12/2026 3:43:49 PM : Loaded file: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model.mot
+14/12/2026 4:00:04 PM : Steady State calculation completed after 3 iterations
+14/12/2026 4:15:41 PM : Only possible to change graph settings when viewing graph screens
+14/12/2026 4:21:12 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\Thermal\
+14/12/2026 4:21:12 PM : Saved graph results to: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\Thermal\GraphResults.ini
+14/12/2026 4:21:55 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\externalCircuits
+14/12/2026 4:23:13 PM : Steady State calculation completed after 3 iterations
+14/12/2026 4:23:19 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MatrixExportData\
+14/12/2026 4:23:29 PM : Resistance data written to file D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MatrixExportData\Basic_Model.rmf
+14/12/2026 4:23:29 PM : Capacitance data written to file D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MatrixExportData\Basic_Model.cmf
+14/12/2026 4:23:29 PM : Power data written to file D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MatrixExportData\Basic_Model.pmf
+14/12/2026 4:23:29 PM : Temperature data written to file D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MatrixExportData\Basic_Model.tmf
+14/12/2026 4:23:29 PM : Node grouping data written to file D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MatrixExportData\Basic_Model.nmf
+14/12/2026 4:24:07 PM : Data has been edited.Do you want to save the file before closing? = Cancel

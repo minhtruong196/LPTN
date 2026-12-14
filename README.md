@@ -15,8 +15,10 @@ V1 đọc [đầu vào vật lý](motor_input.json) và chạy độc lập vớ
 
 ## Hai giai đoạn đã hoàn thành
 
-- [Kiểm chứng bộ giải xác lập](LPTN_report.md) tái lập nghiệm của mạng Motor-CAD 185 nút. Để chạy lại giai đoạn này, cần có đủ năm tệp `.rmf`, `.cmf`, `.pmf`, `.tmf` và `.nmf`. Đặt chúng tại `Basic_Model/MatrixExportData/` hoặc truyền đường dẫn tới tệp `.rmf` cho `lptn_steady_state.py`.
+- [Kiểm chứng bộ giải xác lập](LPTN_report.md) tái lập nghiệm của mạng Motor-CAD 185 nút từ năm tệp ma trận trong [Basic_Model/MatrixExportData](Basic_Model/MatrixExportData). Chạy `python lptn_steady_state.py --reference motorcad_reference.csv --output runs/motorcad_verification.csv` sau khi tạo thư mục `runs/`.
 - [Báo cáo V1 giải tích](LPTN_analytical_v1_report.md) ghi lại sơ đồ mạng, công thức, kết quả đối chiếu và lộ trình nghiên cứu. Các giả thiết của V1 và kết quả baseline được giữ làm mốc cho các lần nghiên cứu sau.
+
+Hồ sơ đối chiếu gồm mô hình [Basic_Model.mot](Basic_Model.mot), bản sao lưu `.bak`, ma trận, kết quả FEA và log trong [Basic_Model](Basic_Model), cùng [slide thiết lập nhiệt](data/Thermal_setup.pptx). Các tệp Motor-CAD gốc có thể chứa tên người dùng, địa chỉ máy chủ license và đường dẫn nội bộ. Repo này dành cho trao đổi riêng trong nhóm nghiên cứu.
 
 ## Tài liệu tham khảo
 

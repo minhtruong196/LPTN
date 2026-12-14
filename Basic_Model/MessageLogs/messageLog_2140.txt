@@ -1,0 +1,39 @@
+11/12/2026 5:07:59 PM : Created file: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MessageLogs\messageLog_2140.txt
+11/12/2026 5:07:59 PM : Loaded file: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model.mot
+11/12/2026 5:08:44 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\FEResultsData\
+11/12/2026 5:08:44 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\FEResultsData\feasys\
+11/12/2026 5:08:44 PM : Status: Solving FEA model
+11/12/2026 5:08:44 PM : Q axis current only Point Calculation
+11/12/2026 5:08:44 PM : Solving FEA model
+11/12/2026 5:08:45 PM : Load Point Calculation
+11/12/2026 5:08:45 PM : Solving FEA model
+11/12/2026 5:08:46 PM : Solving FEA model
+11/12/2026 5:08:47 PM : Solving FEA model
+11/12/2026 5:08:47 PM : Transient Torque Calculation
+11/12/2026 5:08:47 PM : Solving FEA model
+11/12/2026 5:09:00 PM : FEA Calculation Time: 15 Seconds
+11/12/2026 5:09:00 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\FEResultsData\feasys\
+11/12/2026 5:09:00 PM : Solving completed
+11/12/2026 5:09:00 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\Emag\
+11/12/2026 5:09:00 PM : Status: Solving Completed
+11/12/2026 5:24:04 PM : Lamination To Housing Ducts and Water Jacket Housing Ducts not both calculated.
+Calculation is only made using Water Jacket Housing Ducts, Lamination To Housing Ducts are ignored.
+11/12/2026 5:24:10 PM : Circular Housing Ducts and Water Jacket Housing Ducts not both calculated.
+Calculation is only made using Water Jacket Housing Ducts, Circular Housing Ducts are ignored.
+11/12/2026 5:47:11 PM : Transferred E-Magnetic Losses to Thermal model
+11/12/2026 5:47:20 PM : Steady State calculation completed after 3 iterations
+11/12/2026 5:48:01 PM : Status: Solving FEA model
+11/12/2026 5:48:01 PM : Q axis current only Point Calculation
+11/12/2026 5:48:01 PM : Solving FEA model
+11/12/2026 5:48:02 PM : Load Point Calculation
+11/12/2026 5:48:02 PM : Solving FEA model
+11/12/2026 5:48:03 PM : Solving FEA model
+11/12/2026 5:48:04 PM : Solving FEA model
+11/12/2026 5:48:04 PM : Transient Torque Calculation
+11/12/2026 5:48:04 PM : Solving FEA model
+11/12/2026 5:48:17 PM : FEA Calculation Time: 15 Seconds
+11/12/2026 5:48:17 PM : Creating folder: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\FEResultsData\feasys\
+11/12/2026 5:48:17 PM : Solving completed
+11/12/2026 5:48:17 PM : Status: Solving Completed
+11/12/2026 5:48:17 PM : Transferred E-Magnetic Losses to Thermal model
+11/12/2026 5:51:18 PM : Steady State calculation completed after 3 iterations

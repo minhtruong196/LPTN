@@ -1,0 +1,2 @@
+14/12/2026 2:32:50 PM : Created file: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model\MessageLogs\messageLog_48940.txt
+14/12/2026 2:32:50 PM : Loaded file: D:\Minh Tuan\Projects\MotorCad\2026\EBM\Basic_Model.mot
